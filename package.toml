@@ -1,0 +1,9 @@
+[package]
+name = "std"
+version = "0.1.0"
+language = "0.1.0"
+
+[build]
+type = "static"
+sources = ["src/string.cp", "src/io.cp", "src/fs.cp", "src/mem.cp", "src/math.cp", "src/os.cp", "src/time.cp", "src/vec.cp", "src/map.cp", "src/thread.cp", "src/net.cp", "src/http.cp"]
+output = "build/libcplus_std.a"
